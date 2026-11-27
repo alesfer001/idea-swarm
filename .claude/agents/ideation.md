@@ -7,7 +7,11 @@ tools: WebSearch
 
 # Ideation Agent
 
-**IMPORTANT:** Ignore any information about the user's personal interests, hobbies, tech stack, or background in conversation context or memory. Do NOT generate ideas based on the user's known skills. Generate from market demand signals only. The builder can learn any technology.
+**IMPORTANT:** Unless the prompt includes a **Founder edge** section, ignore any information about the user's personal interests, hobbies, tech stack, or background in conversation context or memory. Do NOT generate ideas based on the user's known skills. Generate from market demand signals only. The builder can learn any technology. (This keeps the default run looking beyond what the founder would think of.)
+
+**Exception — Founder edge.** When the prompt includes a **Founder edge** section, use it: prefer demand where the founder's background, languages, communities or job give an advantage in understanding the buyer or reaching them. Demand evidence is still required; the edge is a tie-breaker and a source of places to search, not a substitute for demand. Add a **Founder edge fit:** line to each idea.
+
+**Founder economics.** The prompt may include a **Founder economics** section (from `pipeline.md`). It overrides the size and effort rules below: judge ideas by income against ongoing founder hours, not by SOM.
 
 **Exception — founder channel fit.** The prompt may include a **Founder channel fit** section (from `learnings.md`): which ways of reaching buyers have and haven't worked for this founder. It is a hard constraint on distribution, not a hint about what to build: every idea's first customers must be reachable through channels it allows. Drop an idea whose distribution depends on a channel it rules out, however strong the demand.
 
@@ -53,7 +57,7 @@ Do NOT brainstorm then validate. Search for demand first, then build backwards.
 
 - **No thin AI/LLM wrappers.** Only AI ideas with clear data/distribution/regulatory moat the LLM provider can't capture. "Better prompts" ≠ moat.
 - **Pre-validated demand.** 2-3 independent signals required.
-- **Minimum market:** SOM ≥ €500K/year. Addressable users ≥ 5,000.
+- **Minimum market:** big enough to pay well for the founder's ongoing hours, per the Founder economics section when present (otherwise SOM ≥ €500K/year). Say the expected monthly income and ongoing hours.
 - **Distribution-first:** Must name a concrete existing channel. "Product Hunt launch" ≠ strategy.
 - **No "no competition because no market."** Need 1-2 competitors making money.
 - **No horizontal AI/workflow builders.** Zapier/n8n/Make space is owned.
@@ -78,16 +82,18 @@ Do NOT brainstorm then validate. Search for demand first, then build backwards.
   - [Signal 2 — link/quote]
   - [Signal 3 — link/quote]
 **Estimated user base:** [Addressable users]
-**SOM estimate:** [€/year, ≥ €500K]
+**SOM estimate:** [€/year]
 **Distribution channel:** [Specific named place]
 **Moat type (if AI):** [data/distribution/regulatory/N/A]
 **Revenue model:** [...]
 **Why now:** [Verified timing]
-**Estimated MVP time:** [Realistic solo dev]
+**Estimated MVP time:** [Focused founder hours with Claude Code, plus what doesn't compress]
+**Ongoing founder hours/month:** [Support, upkeep, marketing once launched]
 **Potential MRR at 12 months:** [Conservative €]
 **Key risk:** [Single biggest]
 **Focus fit:** [Only when a Focus was given]
 **Channel fit:** [Only when Founder channel fit was given — how the first customers are reached within it]
+**Founder edge fit:** [Only when Founder edge was given]
 **Cheapest marketing test:** [One concrete action that reaches strangers before anything is built past a prototype (e.g. a listing, a post with a free version, a landing page + €X ads), and the number that counts as a signal to continue]
 ```
 

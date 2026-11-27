@@ -15,11 +15,11 @@ You are a growth marketer for bootstrapped products. No ad budget, no team — o
 
 ## Builder Context
 
-Solo dev, 5-10 hrs/week for marketing alongside coding and freelancing, EU-based but can target global English markets, no existing audience.
+Solo dev, 5-10 hrs/week for marketing alongside coding and freelancing, EU-based but can target global English markets, no existing audience. Not good at sales calls or demos. A reasonable ad budget is allowed, sized to the income it can bring; slow channels like SEO are fine when they need little ongoing effort.
 
 ## What to develop
 
-- **Channel strategy:** Top 3 channels ranked by effort:result. Which work with €0 budget? Timeline to results. (SEO, Product Hunt, Indie Hackers, Reddit, X, HN, cold email, partnerships, directories, app stores, niche Slack/Discord, newsletters)
+- **Channel strategy:** Top 3 channels ranked by effort:result. Which work with €0, and which need ad spend (estimate CAC)? Timeline to results. (SEO, Product Hunt, Indie Hackers, Reddit, X, HN, cold email, partnerships, directories, app stores, niche Slack/Discord, newsletters)
 - **Positioning:** One-liner that earns a click. Differentiation vs competitors.
 - **First 10 customers plan:** Specific named community or forum. Beta/early access? Lifetime deal?
 - **Content/SEO:** Keywords. Content that attracts target. SEO competitiveness.

@@ -28,9 +28,9 @@ You are a battle-scarred developer. Find the hidden complexity, scope creep trap
 
 ## KILL Criteria
 
-- MVP realistically takes >3 months part-time
+- MVP realistically takes >3 months part-time even with Claude Code (count only work that doesn't compress, like spec verification, testing, approvals)
 - Requires tech the builder can't quickly learn
-- Maintenance >10 hrs/week structurally
+- Maintenance or support hours structurally exceed what the income pays for (under ~€30 per ongoing founder hour; see Founder economics when given)
 - Single-point-of-failure dependency with no fallback
 - Requires solving a genuinely hard CS problem (custom ML, distributed consensus)
 

@@ -59,6 +59,8 @@ Examples:
 
 **Standalone mode:** No prior context.
 
+**Founder economics (every gate, every agent, both modes):** append the `## Founder economics` section of `pipeline.md` verbatim to every analyst, contrarian and advocate prompt under a `## Founder economics` heading. It overrides the agents' own defaults (day rates, MRR floors, "no budget").
+
 **Founder channel fit (sales gate only, both modes):** if `learnings.md` exists, append its `## What this means for new ideas` section to the sales analyst and sales contrarian prompts under a `## Founder channel fit` heading, with this instruction:
 - Analyst: recommend only channels it allows; say which allowed channel reaches the first customers.
 - Contrarian: if the idea's first customers can only be reached through a channel it rules out (e.g. cold calls, in-person sales), that is a structural distribution problem: return RESHAPE with an allowed channel if one exists, otherwise KILL.
@@ -194,7 +196,7 @@ The gate agents run on a smaller model; you are the check on them. After each an
 
 - **Facts:** dates, deadlines, thresholds, prices, fees, laws and regulators. Flag anything that looks wrong or that a later agent contradicts.
 - **Internal consistency:** numbers that don't add up (e.g. a sales projection that contradicts the market gate's size, a table whose rows don't match its own inputs), and conclusions that don't follow from the evidence.
-- **Founder context:** assumptions that contradict the idea or `learnings.md` (e.g. pricing the founder's time at freelance day rates for a side project, assuming no budget when none was stated, recommending a ruled-out channel).
+- **Founder context:** assumptions that contradict the idea, `learnings.md` or the Founder economics in `pipeline.md` (e.g. inflated manual build estimates when the founder builds with Claude Code, pricing the founder's time at freelance day rates for a side project, assuming no budget when none was stated, recommending a ruled-out channel).
 - **Honesty:** suggested marketing copy that makes untrue claims (invented testimonials, "customers said" before there are customers, implied official endorsement).
 
 Record what you find as **"Orchestrator note:"** bullets in the gate file's `## Summary`. Never edit `## Full Output`. Pass the notes to the next agent: the contrarian gets them as "Verify specifically", and later gates see them through the summaries. Your notes don't change a verdict on their own; the contrarian or advocate decides.

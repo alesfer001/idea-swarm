@@ -21,6 +21,7 @@ You generate business ideas and store them for evaluation. You are a **lightweig
 - **A preset name** (e.g. `/find-ideas digital-products`): if it matches a `### <name>` heading under `## Presets` in `pipeline.md`, use that preset's **Brief** as the focus and its **Searches** as the search budget.
 - **Free text** (e.g. `/find-ideas "self-serve digital products"`): a one-line focus.
 - **Empty:** an open run.
+- **`--edge`** (anywhere in the arguments, combinable with the above): also send the founder's background from `founder-edge.md` (see Step 1). Strip it before matching a preset name or using free text.
 
 ## Pipeline
 
@@ -31,6 +32,8 @@ Use the **ideation** subagent to generate exactly 3 business ideas. The ideation
 If a preset was given, start the subagent prompt with its Brief verbatim and add `For this run you may use up to <Searches> WebSearch queries.` If free-text focus was given, start with `Focus: <focus>`. Otherwise send no Focus line.
 
 The ideation agent has no file access, so build its prompt from disk:
+- **Founder economics:** include the `## Founder economics` section of `pipeline.md` verbatim under a `## Founder economics` heading.
+- **Founder edge (only with `--edge`):** include the contents of `founder-edge.md` under a `## Founder edge` heading. If the file doesn't exist, tell the user and run without it.
 - **Founder channel fit:** if `learnings.md` exists, include its `## What this means for new ideas` section verbatim under a `## Founder channel fit` heading.
 - **Already tried:** include the `## Rejected Ideas` entries from `rejected-ideas.md`, plus the idea names and one-liners from every report in `output/evaluate-idea/` and from the `## Log` table in `learnings.md`, as a do-not-repeat list.
 
@@ -61,6 +64,8 @@ Each file should contain the full idea description in structured format:
 **Key differentiator:** [Why this beats incumbents]
 **Focus fit:** [Only when a focus was given]
 **Channel fit:** [How the first customers are reached within learnings.md, when present]
+**Founder edge fit:** [Only on `--edge` runs]
+**Effort:** [Build hours with Claude Code, ongoing hours/month, expected monthly income]
 **Cheapest marketing test:** [The ideation agent's proposed test and signal]
 ```
 

@@ -16,9 +16,24 @@ Add, remove, or reorder gates by editing this list. Each entry must match an age
 - **Reshape budget:** 2
 - **Model:** ideation uses claude-opus-5-5 (Haiku followed the ideation brief poorly: weak evidence, ignored the focus). The 20 gate and builder agents use claude-haiku-4-5-20251001.
 
+## Founder economics
+
+Passed verbatim to the ideation agent and to every gate agent (analyst, contrarian, advocate). Where it conflicts with an agent's own defaults (day rates, MRR floors, "no budget", SOM floors), this section wins.
+
+- **Time is the cost, not a day rate.** Judge an idea by what it earns against the founder hours it keeps needing. Never price founder time at a freelance day rate.
+- **The founder builds with Claude Code.** Manual effort estimates have run far too high: work estimated at two weeks has been done in a 30-minute session. Give build effort as focused founder hours with Claude, assume coding takes a small fraction of a manual estimate, and say separately what doesn't compress (research, spec or tax verification, testing with real users, content, approvals).
+- **Low-touch income is the goal.** A few hours of build and setup followed by income with little or no ongoing involvement is a good outcome, even at tens to hundreds of € a month; several such projects can run in parallel. KILL only when the idea needs sustained, close to full-time involvement and doesn't pay for it (rough bar: under ~€30 per ongoing founder hour by month 12), or when it can't cover its own running and ad costs.
+- **Support is fine** as long as the support hours stay worth the money (same per-hour bar).
+- **Ads are allowed.** No fixed budget: a spend in proportion to the income it can bring, while CAC stays well under LTV. Paid acquisition is a valid channel, including for the first customers.
+- **Slow channels are allowed.** Projects run in parallel, so SEO (6–12 months), marketplace ranking and other slow channels are fine when they need little ongoing effort. Don't kill for slowness alone.
+- **Sales motion.** The founder is not good at sales: ideas whose customers come only through calls, demos, in-person or enterprise sales are a KILL, unless the revenue potential is high (several thousand € a month or more), in which case FLAG and say so.
+- **Any business model**, including services, productised services and done-for-you work, when the money is worth the hours (same per-hour bar).
+
 ## Presets
 
 `/find-ideas <preset-name>` sends the preset's brief to the ideation agent instead of a one-line focus. A free-text focus (`/find-ideas "..."`) still works as before.
+
+Add `--edge` to any run (`/find-ideas --edge`, `/find-ideas digital-products --edge`) to also give the ideation agent the founder's own background (`founder-edge.md`, local only, not in git) so it can use what the founder knows and belongs to. Without `--edge`, ideation ignores the founder's background on purpose, so it looks beyond what we would think of ourselves. Running the same preset both ways gives two different batches.
 
 ### digital-products
 
@@ -27,11 +42,11 @@ The setup that produced the MTD Landlord Ledger run (2026-10-16).
 - **Searches:** 12
 - **Brief:**
 
-  > Focus: digital products that earn without the founder's ongoing time. Think templates, toolkits, spreadsheet/Notion/Airtable systems, printable or downloadable packs, info products, and small self-serve web tools (one-time purchase or cheap subscription) that a buyer finds, pays for and uses without ever talking to the founder. NOT B2B SaaS sold to businesses that needs onboarding, integrations, support or sales effort. No done-for-you work, no per-customer service.
+  > Focus: digital products that earn without the founder's ongoing time. Think templates, toolkits, spreadsheet/Notion/Airtable systems, printable or downloadable packs, info products, and small self-serve web tools (one-time purchase or cheap subscription) that a buyer finds, pays for and uses without ever talking to the founder. NOT B2B SaaS sold to businesses that needs onboarding, integrations, support or sales effort.
   >
   > Evidence bar for this run (stricter than usual): demand must be shown by money already changing hands for similar products, e.g. Etsy listings with visible sales/review counts, Gumroad/Lemon Squeezy creators posting revenue, template marketplace sales, Indie Hackers/Starter Story revenue reports, or search demand for a "template"/"tool" keyword. Vendor blogs and listicles do not count as demand. Each idea needs a specific gap in what currently sells (niche, language/country, format, quality), not just "cheaper".
   >
-  > The usual SOM ≥ €500K floor is relaxed for this run: a niche product earning €1–5K/month is a good outcome. Say so in Key risk.
+  > Judge size by the Founder economics: a niche product earning modest income with little ongoing work is a good outcome.
   >
   > Cover several distinct niches/audiences; EU (incl. French-speaking) markets are welcome but not required.
 
@@ -42,7 +57,7 @@ Added after MTD Landlord Ledger (shuffled) and Kit LMNP (killed at finance), 202
 - **Searches:** 12
 - **Brief:**
 
-  > Focus: start from the venue, not the niche. Each idea must begin with a specific place where buyers already ask, in writing, for help with a problem (a subreddit, forum, Facebook group, Discord, marketplace Q&A, Stack Exchange site), and only then propose the product. Same product type as digital-products: templates, toolkits, downloadable packs, info products or small self-serve web tools that a buyer finds, pays for and uses without talking to the founder. No B2B SaaS needing onboarding or sales, no done-for-you work.
+  > Focus: start from the venue, not the niche. Each idea must begin with a specific place where buyers already ask, in writing, for help with a problem (a subreddit, forum, Facebook group, Discord, marketplace Q&A, Stack Exchange site), and only then propose the product. Same product type as digital-products: templates, toolkits, downloadable packs, info products or small self-serve web tools that a buyer finds, pays for and uses without talking to the founder. No B2B SaaS needing onboarding or sales.
   >
   > Required for each idea, before anything else is judged:
   > 1. The venue's URL and its written rule on self-promotion, quoted, showing that linking to a paid product is allowed (a promo thread, a self-promotion day, a marketplace listing, or no ban). A venue that bans promotion does not count, however busy it is.
@@ -51,4 +66,28 @@ Added after MTD Landlord Ledger (shuffled) and Kit LMNP (killed at finance), 202
   >
   > Exclude tax, accounting and admin-filing templates where a free official tool or free spreadsheet already does the job (MTD, LMNP, micro-entrepreneur, particulier-employeur were all killed for this). If free tools exist in the niche, state the reason a buyer would still pay that the free tools don't give.
   >
-  > The usual SOM ≥ €500K floor is relaxed: a niche product earning €1–5K/month is a good outcome. Say so in Key risk. Cover several distinct venues and audiences; EU (incl. French-speaking) markets are welcome but not required.
+  > Judge size by the Founder economics: modest income with little ongoing work is a good outcome. Cover several distinct venues and audiences; EU (incl. French-speaking) markets are welcome but not required.
+
+### marketplace-first
+
+Added 2026-11-27 after the CodeCanyon pass, the first channel found where a new item sells without promotion.
+
+- **Searches:** 12
+- **Brief:**
+
+  > Focus: start from a marketplace where selling is the point and sales are publicly visible (CodeCanyon/Envato, DriveThruRPG/DMsGuild bestseller badges, Etsy, Gumroad, itch.io, Creative Market, Notion/Obsidian/Figma/Shopify/WordPress plugin and template stores, app-store add-on ecosystems), then work back to the product. Add-on ecosystems for a product people already own (e.g. Perfex CRM modules on CodeCanyon) are especially good: buyers search for add-ons by name, so a new listing gets found.
+  >
+  > Required for each idea: (1) at least 3 comparable listings with URL, price and public sales/review/badge count, showing a spread (top seller and a typical recent one, not only the best case); (2) the gap those listings leave, from reviews or buyer requests; (3) how a new seller gets the first 20 buyers there (the marketplace's own search or new-release lists, bundles, a venue that allows promotion, ads), with evidence that it works for new sellers; (4) if free alternatives exist, why a buyer still pays.
+  >
+  > Note: marketplace pages often block automated fetching; say which numbers you could not read so the orchestrator can check them in a browser.
+
+### subscription-service
+
+The "online service with a monthly subscription" run.
+
+- **Searches:** 12
+- **Brief:**
+
+  > Focus: online services paid by monthly or yearly subscription that keep running with little of the founder's time: hosted tools, data feeds, monitoring, alerts, small SaaS, membership or content subscriptions, productised services whose delivery is mostly automated. Each idea must show people already paying a recurring price for something similar (competitor pricing pages with visible customers, reviews, public revenue), and must say what keeps a subscriber paying month after month (why churn stays low).
+  >
+  > Judge size and effort by the Founder economics: recurring income that needs a few hours a month to run is a good outcome even if small. Paid acquisition is allowed when CAC stays well under LTV.

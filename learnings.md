@@ -36,7 +36,8 @@ What has worked and what hasn't when taking ideas to real people. Unlike `reject
 
 - The buyers must gather somewhere online that I can reach **in writing**: forums, subreddits, Telegram/Discord groups, marketplaces, search.
 - Prefer audiences where I can be a genuine participant, and lead with something useful or built (a free version, a demo) before asking for anything.
-- No idea whose first customers depend on phone calls, door-to-door or in-person sales.
+- No idea whose first customers depend on phone calls, door-to-door or in-person sales, unless the revenue potential is high (several thousand € a month or more): then it's a FLAG, not a KILL.
+- Paid ads are a valid channel when CAC stays well under LTV (no fixed budget; size it to the income).
 - Be wary of offline, low-tech audiences (e.g. trades) even if the pain is real: being reachable matters as much as demand.
 - Before building, read the venue's written self-promotion rule. If it bans linking to anything with a paid tier, it isn't a channel for that idea, even if the buyers are there.
 - Count a waitlist sign-up at a stated price as the signal, not free downloads. Downloads of a free version say nothing about paying.

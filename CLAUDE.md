@@ -18,6 +18,22 @@ Business idea generation and evaluation pipeline using Claude Code subagents.
 /build-idea <report>     → produces executable build dossier
 ```
 
+## /find-ideas options
+
+When the user wants new ideas, or a session ends with an idea killed and nothing left to evaluate, suggest one of these runs (and say which hasn't been run lately):
+
+| Run | What it does |
+|---|---|
+| `/find-ideas` | Normal run: demand-first search across industries, no focus |
+| `/find-ideas digital-products` | Templates, toolkits, downloadable packs, info products, small self-serve tools |
+| `/find-ideas subscription-service` | Online services paid monthly/yearly that run with little founder time |
+| `/find-ideas venue-first` | Starts from a place where buyers ask in writing and promotion is allowed |
+| `/find-ideas marketplace-first` | Starts from marketplaces with public sales counts (CodeCanyon, Etsy, DriveThruRPG, plugin stores) |
+| add `--edge` to any of these | Also uses the founder's background (`founder-edge.md`, local only) |
+| `/find-ideas "free text"` | One-line custom focus |
+
+Without `--edge`, ideation ignores the founder's background on purpose, to find ideas we wouldn't think of. Running a preset both ways gives two different batches. Presets live in `pipeline.md`; marketplace-first and venue-first need the main session to read blocked pages (CodeCanyon, Etsy, DriveThruRPG) in Chrome, since the agents can't.
+
 - `/run-gate --auto` chains all remaining gates then calls `/finalize-evaluation`
 - `/run-gate market "some idea"` runs standalone (no `.eval/`, debugging only)
 - `/clear` between gates is recommended — all state lives on disk in `.eval/`
@@ -32,7 +48,7 @@ Business idea generation and evaluation pipeline using Claude Code subagents.
 
 - **Skills:** `/.claude/skills/{find-ideas,evaluate-idea,run-gate,finalize-evaluation,build-idea}/SKILL.md`
 - **Agents:** `/.claude/agents/` — 1 ideation + 5×(analyst, contrarian, advocate) + 5 builders
-- **Config:** `/pipeline.md` — gate order, reshape budget, model
+- **Config:** `/pipeline.md` — gate order, reshape budget, model, **Founder economics** (passed to ideation and every gate agent: income per ongoing founder hour, Claude-speed build estimates, ads allowed, slow channels allowed, sales-heavy = FLAG if revenue is high), presets
 - **Working state:** `/.ideas/` (current batch), `/.eval/` (evaluation state — ephemeral)
 - **Output:** `/output/evaluate-idea/`, `/output/build-idea/`, `/rejected-ideas.md`
 - **Learnings:** `/learnings.md` — which channels have and haven't worked for the founder; update after each marketing test. `/find-ideas` passes its "What this means for new ideas" section to ideation as a hard distribution constraint, and `/run-gate` passes it to the sales gate.
