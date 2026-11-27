@@ -61,6 +61,8 @@ Examples:
 
 **Founder economics (every gate, every agent, both modes):** append the `## Founder economics` section of `pipeline.md` verbatim to every analyst, contrarian and advocate prompt under a `## Founder economics` heading. It overrides the agents' own defaults (day rates, MRR floors, "no budget").
 
+**Orchestrator evidence (every gate, pipeline mode):** if `.eval/orchestrator-evidence.md` exists, tell every agent to read it. It holds numbers the orchestrator read in a browser and outranks the agents' search snippets.
+
 **Founder channel fit (sales gate only, both modes):** if `learnings.md` exists, append its `## What this means for new ideas` section to the sales analyst and sales contrarian prompts under a `## Founder channel fit` heading, with this instruction:
 - Analyst: recommend only channels it allows; say which allowed channel reaches the first customers.
 - Contrarian: if the idea's first customers can only be reached through a channel it rules out (e.g. cold calls, in-person sales), that is a structural distribution problem: return RESHAPE with an allowed channel if one exists, otherwise KILL.
@@ -202,6 +204,21 @@ The gate agents run on a smaller model; you are the check on them. After each an
 Record what you find as **"Orchestrator note:"** bullets in the gate file's `## Summary`. Never edit `## Full Output`. Pass the notes to the next agent: the contrarian gets them as "Verify specifically", and later gates see them through the summaries. Your notes don't change a verdict on their own; the contrarian or advocate decides.
 
 **Tell the user your take, in chat, after every agent** (auto mode included). Do this before launching the next agent. Give a short block per agent: its verdict and score, the 2–3 findings that matter, then "My take:", where you say what you believe, what you doubt and why (the orchestrator notes in plain words), and whether the verdict looks right to you. Don't just say that the next agent is running.
+
+## Orchestrator browser checks
+
+The gate agents only have WebSearch/WebFetch, and the pages that decide most verdicts block them (Etsy, CodeCanyon/Envato, Gumroad, DriveThruRPG, Notion's marketplace; Reddit can't be read by any tool, so ask the user to paste it). When a verdict rests on a number an agent couldn't read or only guessed from a snippet, read it yourself in Chrome before the next agent runs, then append it to `.eval/orchestrator-evidence.md` with the date and what it means.
+
+What to read:
+- **Sales counts and spread** on the marketplace: the top seller, typical recent items, and older items, to get a real sales rate per month (lifetime sales ÷ age), not only the best case.
+- **Saturation:** number of listings for the buyer's search term, how many are free, typical price after discounts.
+- **Item comments or reviews** on comparable listings: how often buyers ask for help (upkeep), and complaints or "I'd buy if…" requests (gaps).
+- **Stale proven sellers** for a gap check: items with many sales whose last update is old, then their comments for unmet demand.
+- **Venue rules:** a venue's written self-promotion rule before counting it as a channel.
+
+Batch the Chrome actions, decline non-essential cookies, and stop after a few pages if the answer is clear. Tell the user what you read and how it changes the verdict, in your take after the agent.
+
+Before recommending a build for a surviving idea, do the gap check above if no gate did, and record the pick in the final report.
 
 ## Gate file format
 

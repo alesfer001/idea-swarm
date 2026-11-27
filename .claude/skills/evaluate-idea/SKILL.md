@@ -107,6 +107,10 @@ gates_order: [comma-separated gate list from pipeline.md]
 (none yet)
 ```
 
+### Step 4b: Browser evidence
+
+If the idea's evidence lives on pages the agents can't read (marketplaces, Notion/Etsy/Gumroad listings, CodeCanyon, forums), read the key numbers in Chrome now and start `.eval/orchestrator-evidence.md` (see "Orchestrator browser checks" in `/run-gate`). Every gate agent reads it.
+
 ### Step 5: Prompt next action
 
 Display the normalized idea and tell the user:

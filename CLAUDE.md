@@ -32,7 +32,7 @@ When the user wants new ideas, or a session ends with an idea killed and nothing
 | add `--edge` to any of these | Also uses the founder's background (`founder-edge.md`, local only) |
 | `/find-ideas "free text"` | One-line custom focus |
 
-Without `--edge`, ideation ignores the founder's background on purpose, to find ideas we wouldn't think of. Running a preset both ways gives two different batches. Presets live in `pipeline.md`; marketplace-first and venue-first need the main session to read blocked pages (CodeCanyon, Etsy, DriveThruRPG) in Chrome, since the agents can't.
+Without `--edge`, ideation ignores the founder's background on purpose, to find ideas we wouldn't think of. Running a preset both ways gives two different batches. Presets live in `pipeline.md`; marketplace-first and venue-first need the main session to read blocked pages (CodeCanyon, Etsy, DriveThruRPG) in Chrome, since the agents can't. During evaluations the main session does the same (see "Orchestrator browser checks" in `/run-gate`) and saves what it reads to `.eval/orchestrator-evidence.md`, which every gate agent reads.
 
 - `/run-gate --auto` chains all remaining gates then calls `/finalize-evaluation`
 - `/run-gate market "some idea"` runs standalone (no `.eval/`, debugging only)
