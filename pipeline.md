@@ -84,6 +84,8 @@ Added 2026-11-27 after the CodeCanyon pass, the first channel found where a new 
   > Required for each idea: (1) at least 3 comparable listings with URL, price and public sales/review/badge count, showing a spread (top seller and a typical recent one, not only the best case); (2) the gap those listings leave, from reviews or buyer requests; (3) how a new seller gets the first 20 buyers there (the marketplace's own search or new-release lists, bundles, a venue that allows promotion, ads), with evidence that it works for new sellers; (4) if free alternatives exist, why a buyer still pays.
   >
   > Note: marketplace pages often block automated fetching; say which numbers you could not read so the orchestrator can check them in a browser.
+  >
+  > Before assuming a new seller gets found, look at the newest listings in that marketplace (its "new" sort or API) and report their sales or install counts. A marketplace flooded with new listings that sell nothing does not count as a channel. (The Atlassian Forge idea was killed this way: ~700 new Cloud apps a month, median 0 installs.)
 
 ### subscription-service
 
