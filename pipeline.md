@@ -49,6 +49,8 @@ The setup that produced the MTD Landlord Ledger run (2026-10-16).
   > Judge size by the Founder economics: a niche product earning modest income with little ongoing work is a good outcome.
   >
   > Cover several distinct niches/audiences; EU (incl. French-speaking) markets are welcome but not required.
+  >
+  > Existing web tools count as competitors, not only marketplace listings: for any self-serve web tool, search Google for "[need] gratuit / générateur / calculateur" (or the English equivalent) and list the tools already there, free and paid, before claiming a gap. (Kit LMNP and the custody-calendar idea were both killed by web tools the marketplace search missed.)
 
 ### venue-first
 
@@ -67,6 +69,8 @@ Added after MTD Landlord Ledger (shuffled) and Kit LMNP (killed at finance), 202
   > Exclude tax, accounting and admin-filing templates where a free official tool or free spreadsheet already does the job (MTD, LMNP, micro-entrepreneur, particulier-employeur were all killed for this). If free tools exist in the niche, state the reason a buyer would still pay that the free tools don't give.
   >
   > Judge size by the Founder economics: modest income with little ongoing work is a good outcome. Cover several distinct venues and audiences; EU (incl. French-speaking) markets are welcome but not required.
+  >
+  > Existing web tools count as competitors, not only marketplace listings: for any self-serve web tool, search Google for "[need] gratuit / générateur / calculateur" (or the English equivalent) and list the tools already there, free and paid, before claiming a gap. (Kit LMNP and the custody-calendar idea were both killed by web tools the marketplace search missed.)
 
 ### marketplace-first
 
