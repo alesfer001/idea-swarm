@@ -95,3 +95,5 @@ The "online service with a monthly subscription" run.
   > Focus: online services paid by monthly or yearly subscription that keep running with little of the founder's time: hosted tools, data feeds, monitoring, alerts, small SaaS, membership or content subscriptions, productised services whose delivery is mostly automated. Each idea must show people already paying a recurring price for something similar (competitor pricing pages with visible customers, reviews, public revenue), and must say what keeps a subscriber paying month after month (why churn stays low).
   >
   > Judge size and effort by the Founder economics: recurring income that needs a few hours a month to run is a good outcome even if small. Paid acquisition is allowed when CAC stays well under LTV.
+  >
+  > Before claiming a gap, search Google for the exact product in the target country (e.g. "[data] leads uk", "[need] monitoring tool") and list the existing services, free and paid. Feeds built on free open data are easy to copy: the UK food-business feed and PrestaWatch ideas both had live competitors that one search found.
