@@ -28,6 +28,11 @@ Passed verbatim to the ideation agent and to every gate agent (analyst, contrari
 - **Slow channels are allowed.** Projects run in parallel, so SEO (6–12 months), marketplace ranking and other slow channels are fine when they need little ongoing effort. Don't kill for slowness alone.
 - **Sales motion.** The founder is not good at sales: ideas whose customers come only through calls, demos, in-person or enterprise sales are a KILL, unless the revenue potential is high (several thousand € a month or more), in which case FLAG and say so.
 - **Any business model**, including services, productised services and done-for-you work, when the money is worth the hours (same per-hour bar).
+- **Competitors alone are not a kill.** Products that sell show that people pay. Kill on competition only when one of these holds, and say which:
+  1. the whole need is already met, for the same buyer, free or for less (e.g. a free generator that produces the same document);
+  2. our stated differentiator is already shipped by someone else and nothing else is left;
+  3. new sellers in the channel don't get found: the newest listings sell close to nothing, or the whole market is too small to clear the per-hour bar.
+  Otherwise, incumbents with sales plus a gap buyers complain about (in reviews or forums), or that are expensive or weak, are a reason to continue.
 
 ## Presets
 
