@@ -12,3 +12,10 @@ Places where buyers ask in writing, with their self-promotion rule as read. `/id
 | enworld.org | Promotions/Press forum exists | Terms say nothing on self-promotion | not counted | 2026-11-28 |
 | forums.sketchup.com | **No** | "The self-promotion or sale of personal products and services … are not permitted" | n/a | 2026-11-28 |
 | community.glowforge.com | Free designs only | FAQ rules cover free designs only | n/a | 2026-11-28 |
+| forum.cursor.com, Showcase category | **Yes**, with disclosure | "Sharing what you've built with or for Cursor is welcome… The Showcase category is an especially great place"; "If you're sharing something you sell or profit from, say so" | not counted | 2026-11-28 |
+| community.n8n.io, Built with n8n category | No ban found | Guidelines have no self-promotion clause; "Built with n8n" is "for showing off the projects that you've built" | Built with n8n: several new posts a day | 2026-11-28 |
+| forum.obsidian.md | No ban found | Guidelines: "Don't post spam or otherwise vandalize the forum." | not counted | 2026-11-28 |
+| discourse.mcneel.com (Rhino/Grasshopper) | No ban found | Guidelines have no self-promotion clause; paid plugins sell on food4rhino | not counted | 2026-11-28 |
+| forum.kicad.info | No ban found | Guidelines have no self-promotion clause | not counted | 2026-11-28 |
+| forum.godotengine.org | **Ask mods first** | "reach out to the mod team before advertising anything else … and wait for permission/denial" | n/a | 2026-11-28 |
+| community.make.com | **No** (outside Hire a Pro) | "zero-tolerance policy for spam or self-promotion outside of the designated areas"; no product-page links even there | n/a | 2026-11-28 |
