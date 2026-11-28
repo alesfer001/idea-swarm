@@ -1,38 +1,45 @@
 ---
 name: idea-sweep
-description: Run every find-ideas preset with and without --edge (10 ideation runs), dedupe the ideas, triage each one with a quick Chrome check against the kill rule, then, after the user picks the survivors, evaluate them one at a time through the full gate funnel. Use when the user says "/idea-sweep", "run all presets", "full sweep", or wants a fresh batch of ideas found and evaluated end to end.
+description: Run the open run and every find-ideas preset (founder edge only on request), dedupe the ideas, triage each one with a quick Chrome check against the kill rule, then, after the user picks the survivors, evaluate them one at a time through the full gate funnel. Use when the user says "/idea-sweep", "run all presets", "full sweep", or wants a fresh batch of ideas found and evaluated end to end.
 ---
 
 # Idea Sweep — Find, Triage, Evaluate
 
-One pass from nothing to evaluated ideas: 10 ideation runs, a cheap triage, one stop for the user, then the full funnel on the ideas they keep.
+One pass from nothing to evaluated ideas: one ideation run per preset plus an open run, a cheap triage, one stop for the user, then the full funnel on the ideas they keep.
 
 Runs in the **main session only**: triage and the gates' browser checks need Chrome, which subagents can't drive.
 
 ## Input
 
 `$ARGUMENTS` is optional:
-- **Empty:** all presets in `pipeline.md` plus the open run, each with and without `--edge`.
-- **Preset names** (e.g. `/idea-sweep marketplace-first subscription-service`): only those, both ways.
-- **`--no-edge`** or **`--edge-only`:** run one side only.
+- **Empty:** all presets in `pipeline.md` plus the open run, without `--edge`.
+- **Preset names** (e.g. `/idea-sweep marketplace-first price-gap`): only those.
+- **`--edge`:** also run each one with the founder's background (`founder-edge.md`). Off by default: in the 2026-11-28 sweeps, edge runs found 2 ideas in 5 runs and neither used the edge; the niches it points to were already mined out.
 
-## Step 1: Ideation (10 runs in parallel)
+## Step 1: Ideation (all runs in parallel)
 
-Runs = `normal` (open run, no Focus line) + every `### <name>` under `## Presets` in `pipeline.md`, each with and without edge.
+Runs = `normal` (open run, no Focus line) + every `### <name>` under `## Presets` in `pipeline.md`; with `--edge`, each one also with edge.
 
 1. Move the existing `.ideas/runs/` to `.ideas/runs-previous/` (replacing whatever is there), then recreate `.ideas/runs/`.
 2. **Before the venue-first runs:** read `venues.md`. If it has fewer than ~8 venues that allow paid links, add more first: read candidate venues' rules pages in Chrome (forums, Facebook groups the user belongs to, Discord rules channels if visible; Reddit can't be read, ask the user to paste a sub's rules) and record each one in `venues.md` with the quoted rule and date. Send the venue-first runs `venues.md` under a `## Checked venues` heading.
-3. Build each run's ideation prompt exactly as `/find-ideas` Step 1 describes (preset Brief and search budget, Founder economics, Founder edge on edge runs, Founder channel fit, Already tried). Read the find-ideas skill for the details; the do-not-repeat list is the same for all 10 runs.
-4. Launch the 10 **ideation** subagents in one message, in the background. Don't do other work in the meantime; wait for the notifications.
-5. For each run, write its raw output to `.ideas/runs/<run>/raw.md` and each idea to `.ideas/runs/<run>/idea-N.md` in the find-ideas file format (`<run>` is the preset name, with `-edge` appended on edge runs). Keep each idea's **Evidence** section verbatim.
+3. **Source pack (Chrome).** Agents can't read Etsy, Reddit or most app-store review pages, and their WebSearch mostly returns listicles. Before launching, spend about 20 minutes in Chrome collecting raw buyer complaints and sales data, and write them to `.ideas/runs/SOURCE-PACK.md` (each item: URL, what it is, the numbers or a short quote under 15 words):
+   - 1–3 star reviews of the top apps in 2–3 app stores (Shopify, WordPress.org, Chrome Web Store, Atlassian), sorted by rating;
+   - the most-voted open or "accepted but not shipped" requests on 2–3 vendor idea boards (Xero, Shopify, Notion, HubSpot);
+   - Etsy and Gumroad listings with visible sales in 2–3 categories, newest and best-selling;
+   - Reddit threads only if the user pastes them.
+
+   Vary the stores and boards between sweeps (note which were used at the top of the file). Send the pack to every run under a `## Source pack` heading, with: "Start from these sources before searching; they were read in a browser and outrank search snippets."
+4. Build each run's ideation prompt exactly as `/find-ideas` Step 1 describes (preset Brief and search budget, Founder economics, Founder edge on edge runs, Founder channel fit, Already tried). Read the find-ideas skill for the details; the do-not-repeat list is the same for all 10 runs.
+5. Launch all **ideation** subagents in one message, in the background. Don't do other work in the meantime; wait for the notifications.
+6. For each run, write its raw output to `.ideas/runs/<run>/raw.md` and each idea to `.ideas/runs/<run>/idea-N.md` in the find-ideas file format (`<run>` is the preset name, with `-edge` appended on edge runs). Keep each idea's **Evidence** section verbatim.
 
 ## Step 2: Dedupe
 
 Write `.ideas/runs/COMPARISON.md` (the format of the previous one in `.ideas/runs-previous/COMPARISON.md` is a good model):
-- A table of runs × with/without edge, listing idea names.
+- A table of runs (and with/without edge, if `--edge` was given), listing idea names.
 - **Repeats:** ideas that came up in more than one run. Merge them into one candidate, keeping the strongest evidence from each. Note when several runs rest on the same single source (that counts as one data point).
 - **Already killed:** any candidate that matches an entry in `rejected-ideas.md` or a report in `output/evaluate-idea/`. Drop it, unless it answers the reason that idea was killed; then keep it and say how.
-- **With vs without edge:** two or three lines on how the batches differ.
+- **With vs without edge** (only with `--edge`): two or three lines on how the batches differ.
 
 ## Step 3: Triage (Chrome)
 

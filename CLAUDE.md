@@ -18,7 +18,7 @@ Business idea generation and evaluation pipeline using Claude Code subagents.
 /build-idea <report>     → produces executable build dossier
 ```
 
-`/idea-sweep` does it all in one go: every preset with and without `--edge` (10 ideation runs), dedupe, a quick Chrome triage of each idea against the kill rule, one stop for the user to pick survivors, then `/evaluate-idea` + `/run-gate --auto` on each pick in turn. Main session only (Chrome).
+`/idea-sweep` does it all in one go: every preset plus an open run (founder edge only with `--edge`), a Chrome source pack of buyer complaints sent to every run, dedupe, a quick Chrome triage of each idea against the kill rule, one stop for the user to pick survivors, then `/evaluate-idea` + `/run-gate --auto` on each pick in turn. Main session only (Chrome).
 
 ## /find-ideas options
 

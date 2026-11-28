@@ -6,7 +6,7 @@ A Claude Code subagent pipeline for generating, stress-testing, and planning bus
 
 ```
 /find-ideas                        Generate 3 ideas and store in .ideas/
-/idea-sweep                        All presets ± edge, triage, then evaluate the picks one by one
+/idea-sweep                        All presets + source pack, triage, then evaluate the picks one by one
 /evaluate-idea <1|2|3|text|path>   Run an idea through the full kill-gate funnel
 /build-idea <report>               Turn a validated idea into an executable build dossier
 /run-gate <domain> <idea>          Run a single gate (debugging/inspection)

@@ -104,3 +104,17 @@ The "online service with a monthly subscription" run.
   > Judge size and effort by the Founder economics: recurring income that needs a few hours a month to run is a good outcome even if small. Paid acquisition is allowed when CAC stays well under LTV.
   >
   > Before claiming a gap, search Google for the exact product in the target country (e.g. "[data] leads uk", "[need] monitoring tool") and list the existing services, free and paid. Feeds built on free open data are easy to copy: the UK food-business feed and PrestaWatch ideas both had live competitors that one search found.
+
+### price-gap
+
+Added 2026-11-28 after the second sweep: its only survivor (Murder EVJF) sat between a cheap generic kit and an expensive made-to-order service.
+
+- **Searches:** 12
+- **Brief:**
+
+  > Focus: find markets where buyers choose between a cheap generic do-it-yourself product (template, kit, printable, plugin, course) and an expensive made-to-order service (freelancer, agency, consultant, bespoke maker), with nothing automated in between. The product is the middle: a self-serve tool or generator that produces the tailored result at close to the generic price, which a buyer finds, pays for and uses without talking to the founder.
+  >
+  > Required for each idea: (1) the generic product, with URL, price and visible sales or reviews; (2) the made-to-order service, with URL and price, showing people pay it (reviews, order counts, Fiverr/Malt/ComeUp gigs with order numbers); (3) a search showing no automated middle option exists yet: search "[result] generator", "[result] personnalisé / custom / personalised" and the platform's app store, and name anything found; (4) the search terms buyers use and where they ask.
+  >
+  > Judge size by the Founder economics. Cover several countries and audiences, not only France and the UK.
+

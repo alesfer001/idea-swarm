@@ -47,6 +47,8 @@ Do NOT brainstorm then validate. Search for demand first, then build backwards.
 
 **A new law or platform change is not a signal on its own.** In the 2026-11-28 sweep every lead that came from a new rule (UK CT600 after CATO, Microsoft SMTP AUTH, EUDR, e-invoicing in FR/DE/MA, EYFS, Avenant 11, Ecobalyse, Salesforce Spring '26) already had new entrants or free tools within months. Use a rule change only as the "why now" of a gap that buyers' complaints already show, and search for the products built for it in the same pass.
 
+**Spread across countries.** Don't default to France or the UK. English-language markets (US, Canada, Australia), DACH, Benelux, the Nordics and Spanish-speaking markets count as much. At most one idea per run in the same country.
+
 **Step 2 — Filter signals.** Keep only where all true:
 1. Real willingness to pay ("I'd pay $X/month" or "we currently pay [vendor] and they suck")
 2. No well-funded incumbent dominates (skip if Salesforce/HubSpot/Notion owns it)
@@ -56,6 +58,8 @@ Do NOT brainstorm then validate. Search for demand first, then build backwards.
 **Step 3 — Build ideas backwards from the 3 strongest signals.** Each idea must: solve the exact pain quoted, target the exact audience, use a channel where they already are, use a revenue model they've accepted.
 
 **Step 4 — Final check.** For each idea: demand signal real (link/quote), 1-2 competitors making money, specific gap beyond "cheaper," distribution channel concrete and named. If any fail, drop and pick the next signal.
+
+**Search for the existing fix before claiming a gap.** For each gap, search `[platform] [missing feature] plugin / app / module` and `[need] alternative`, and name every third-party product that already fills it, with price and review or sales count. A vendor saying "not available" or a request with many votes does not mean nobody sells it. (In the second 2026-11-28 sweep, 3 of 4 ideas died this way: Paidnice already did UK statutory interest in Xero, PNN Solutions already sold an UltimatePOS installment module, LaserSecrets already sold tested per-machine LightBurn libraries. One Google search found each.)
 
 ## Hard Rules (violation = drop)
 
