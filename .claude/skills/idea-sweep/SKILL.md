@@ -28,8 +28,10 @@ Runs = `normal` (open run, no Focus line) + every `### <name>` under `## Presets
    - Etsy and Gumroad listings with visible sales in 2–3 categories, newest and best-selling;
    - Reddit threads only if the user pastes them.
 
+   Collect with a script where the site allows it (WordPress.org reviews, Shopify app reviews, Discourse boards' JSON, Gumroad Discover with `&sort=most_reviewed`) and use Chrome only for pages that block scripts: Chrome's JavaScript tool returns about 1,000 characters per call. Etsy search pages show no sales or review counts; only listing and shop pages do.
+
    Vary the stores and boards between sweeps (note which were used at the top of the file). Send the pack to every run under a `## Source pack` heading, with: "Start from these sources before searching; they were read in a browser and outrank search snippets."
-4. Build each run's ideation prompt exactly as `/find-ideas` Step 1 describes (preset Brief and search budget, Founder economics, Founder edge on edge runs, Founder channel fit, Already tried). Read the find-ideas skill for the details; the do-not-repeat list is the same for all 10 runs.
+4. Build each run's ideation prompt exactly as `/find-ideas` Step 1 describes (preset Brief and search budget, Founder economics, Founder edge on edge runs, Founder channel fit, Already tried). Read the find-ideas skill for the details; the do-not-repeat list is the same for every run.
 5. Launch all **ideation** subagents in one message, in the background. Don't do other work in the meantime; wait for the notifications.
 6. For each run, write its raw output to `.ideas/runs/<run>/raw.md` and each idea to `.ideas/runs/<run>/idea-N.md` in the find-ideas file format (`<run>` is the preset name, with `-edge` appended on edge runs). Keep each idea's **Evidence** section verbatim.
 
