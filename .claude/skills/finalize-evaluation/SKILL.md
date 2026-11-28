@@ -74,6 +74,8 @@ If the idea was killed (contrarian KILL + advocate UPHOLD KILL), append to `reje
 
 ### Step 6: Prompt next action
 
+Skip this step when running inside `/idea-sweep`: the sweep moves on to its next candidate.
+
 **If SURVIVED (any variant):**
 
 Display the verdict and report path, then use `AskUserQuestion`:

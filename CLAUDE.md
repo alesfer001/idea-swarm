@@ -18,6 +18,8 @@ Business idea generation and evaluation pipeline using Claude Code subagents.
 /build-idea <report>     → produces executable build dossier
 ```
 
+`/idea-sweep` does it all in one go: every preset with and without `--edge` (10 ideation runs), dedupe, a quick Chrome triage of each idea against the kill rule, one stop for the user to pick survivors, then `/evaluate-idea` + `/run-gate --auto` on each pick in turn. Main session only (Chrome).
+
 ## /find-ideas options
 
 When the user wants new ideas, or a session ends with an idea killed and nothing left to evaluate, suggest one of these runs (and say which hasn't been run lately):
@@ -46,7 +48,7 @@ Without `--edge`, ideation ignores the founder's background on purpose, to find 
 
 ## Architecture
 
-- **Skills:** `/.claude/skills/{find-ideas,evaluate-idea,run-gate,finalize-evaluation,build-idea}/SKILL.md`
+- **Skills:** `/.claude/skills/{find-ideas,idea-sweep,evaluate-idea,run-gate,finalize-evaluation,build-idea}/SKILL.md`
 - **Agents:** `/.claude/agents/` — 1 ideation + 5×(analyst, contrarian, advocate) + 5 builders
 - **Config:** `/pipeline.md` — gate order, reshape budget, model, **Founder economics** (passed to ideation and every gate agent: income per ongoing founder hour, Claude-speed build estimates, ads allowed, slow channels allowed, sales-heavy = FLAG if revenue is high), presets
 - **Working state:** `/.ideas/` (current batch), `/.eval/` (evaluation state — ephemeral)
