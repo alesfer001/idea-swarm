@@ -21,9 +21,10 @@ Runs in the **main session only**: triage and the gates' browser checks need Chr
 Runs = `normal` (open run, no Focus line) + every `### <name>` under `## Presets` in `pipeline.md`, each with and without edge.
 
 1. Move the existing `.ideas/runs/` to `.ideas/runs-previous/` (replacing whatever is there), then recreate `.ideas/runs/`.
-2. Build each run's ideation prompt exactly as `/find-ideas` Step 1 describes (preset Brief and search budget, Founder economics, Founder edge on edge runs, Founder channel fit, Already tried). Read the find-ideas skill for the details; the do-not-repeat list is the same for all 10 runs.
-3. Launch the 10 **ideation** subagents in one message, in the background. Don't do other work in the meantime; wait for the notifications.
-4. For each run, write its raw output to `.ideas/runs/<run>/raw.md` and each idea to `.ideas/runs/<run>/idea-N.md` in the find-ideas file format (`<run>` is the preset name, with `-edge` appended on edge runs). Keep each idea's **Evidence** section verbatim.
+2. **Before the venue-first runs:** read `venues.md`. If it has fewer than ~8 venues that allow paid links, add more first: read candidate venues' rules pages in Chrome (forums, Facebook groups the user belongs to, Discord rules channels if visible; Reddit can't be read, ask the user to paste a sub's rules) and record each one in `venues.md` with the quoted rule and date. Send the venue-first runs `venues.md` under a `## Checked venues` heading.
+3. Build each run's ideation prompt exactly as `/find-ideas` Step 1 describes (preset Brief and search budget, Founder economics, Founder edge on edge runs, Founder channel fit, Already tried). Read the find-ideas skill for the details; the do-not-repeat list is the same for all 10 runs.
+4. Launch the 10 **ideation** subagents in one message, in the background. Don't do other work in the meantime; wait for the notifications.
+5. For each run, write its raw output to `.ideas/runs/<run>/raw.md` and each idea to `.ideas/runs/<run>/idea-N.md` in the find-ideas file format (`<run>` is the preset name, with `-edge` appended on edge runs). Keep each idea's **Evidence** section verbatim.
 
 ## Step 2: Dedupe
 

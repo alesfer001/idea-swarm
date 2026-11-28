@@ -64,7 +64,7 @@ Added after MTD Landlord Ledger (shuffled) and Kit LMNP (killed at finance), 202
 - **Searches:** 12
 - **Brief:**
 
-  > Focus: start from the venue, not the niche. Each idea must begin with a specific place where buyers already ask, in writing, for help with a problem (a subreddit, forum, Facebook group, Discord, marketplace Q&A, Stack Exchange site), and only then propose the product. Same product type as digital-products: templates, toolkits, downloadable packs, info products or small self-serve web tools that a buyer finds, pays for and uses without talking to the founder. No B2B SaaS needing onboarding or sales.
+  > Focus: start from the venue, not the niche. Each idea must begin with a specific place where buyers already ask, in writing, for help with a problem (a subreddit, forum, Facebook group, Discord, marketplace Q&A, Stack Exchange site), and only then propose the product. Start from the venues listed under "## Checked venues" below: their self-promotion rules have already been read, and Reddit, Facebook groups and Discord can't be read by you anyway. You may add a venue that isn't listed only if you can read its rules page yourself and quote it. Same product type as digital-products: templates, toolkits, downloadable packs, info products or small self-serve web tools that a buyer finds, pays for and uses without talking to the founder. No B2B SaaS needing onboarding or sales.
   >
   > Required for each idea, before anything else is judged:
   > 1. The venue's URL and its written rule on self-promotion, quoted, showing that linking to a paid product is allowed (a promo thread, a self-promotion day, a marketplace listing, or no ban). A venue that bans promotion does not count, however busy it is.

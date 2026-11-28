@@ -43,6 +43,10 @@ Do NOT brainstorm then validate. Search for demand first, then build backwards.
 
 **Step 1 — Search for pain (within budget):** Run queries like `"I would pay for" [workflow] reddit`, `"there's no good tool for"`, `"we still use spreadsheets for" site:reddit.com`, complaints in non-obvious professional communities (veterinarians, property managers, event planners, trades, logistics, compliance officers, dental offices, bookkeepers). Cover 5+ distinct industries — don't cluster in tech/dev.
 
+**Start from complaints about something people already pay for.** Spend most searches on written complaints about a paid incumbent: app-store and marketplace reviews (1–3 stars), Trustpilot/G2/Capterra reviews, vendor product-idea boards (e.g. productideas.xero.com, Shopify community feature requests), vendor support forums, "alternative to [product]" threads. A complaint about a product people pay for shows money and a gap at once.
+
+**A new law or platform change is not a signal on its own.** In the 2026-11-28 sweep every lead that came from a new rule (UK CT600 after CATO, Microsoft SMTP AUTH, EUDR, e-invoicing in FR/DE/MA, EYFS, Avenant 11, Ecobalyse, Salesforce Spring '26) already had new entrants or free tools within months. Use a rule change only as the "why now" of a gap that buyers' complaints already show, and search for the products built for it in the same pass.
+
 **Step 2 — Filter signals.** Keep only where all true:
 1. Real willingness to pay ("I'd pay $X/month" or "we currently pay [vendor] and they suck")
 2. No well-funded incumbent dominates (skip if Salesforce/HubSpot/Notion owns it)
