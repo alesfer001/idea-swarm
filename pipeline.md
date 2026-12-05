@@ -34,6 +34,20 @@ Passed verbatim to the ideation agent and to every gate agent (analyst, contrari
   3. new sellers in the channel don't get found: the newest listings sell close to nothing, or the whole market is too small to clear the per-hour bar.
   Otherwise, incumbents with sales plus a gap buyers complain about (in reviews or forums), or that are expensive or weak, are a reason to continue.
 
+### Lessons from the 16-case backtest (2026-12)
+
+Real past ideas with known outcomes, judged as if at launch. idea-swarm talked down 5 of 9 winners and got the failures right. These rules fix what it got wrong:
+
+- **A cheap test beats a forecast.** When little money is at risk (roughly under €500) and a test answers the question within ~3 months, the answer is the test, not a KILL on a forecast: what to launch, a pass mark (a number), a period, a stop rule. Marketplace and creator outcomes are fat-tailed: most sellers sell little, a few sell a lot, so an average-newcomer base case says "no" every time. (Winners talked down: Vinted resale, Etsy AI PNGs, Etsy print-on-demand gifts, a €69.99 Notion template, plus a crowded-market app. Winners backed: TikTok jewellery and a coaching bootcamp, both as capped trials.)
+- **Crowded with paying buyers is demand proof.** The question becomes: can we reach buyers for less than they pay, and with what edge in ranking or execution (search position, reviews, speed, catalogue width)?
+- **Volume alone is not a strategy.** A marketplace volume test must include a niche choice and a step to copy what sells into neighbouring niches. (100 generic KDP books earned $288; Etsy winners went narrow, then cloned what sold.)
+- **Stop rules count over a period and try one change first.** Don't stop on one launch: name the one channel or format change to try before stopping. (A bootcamp sold 4 of 12 seats at launch, moved to YouTube and evergreen enrolment, and made ~€70k in 9 months.)
+- **Pre-sales from people who know the founder are not demand.** Count only buyers who didn't know the founder. (20 friendly pre-sales, then 5 stranger sales in a year.)
+- **The founder's own story or community is a channel to test,** not zero because "no audience" is stated; a paid pre-sale tests it.
+- **Check for channel conflict:** do the people who own the channel (influencers, the platform, partners) sell the same thing to the same buyers?
+- **Size the upside from comparable real cases,** next to the desk base case. Desk forecasts were 10-50× too small for the winners.
+- **Price above free alternatives is not a kill on its own.** Buyers paid €69.99 for a template in a sea of free ones.
+
 ## Presets
 
 `/find-ideas <preset-name>` sends the preset's brief to the ideation agent instead of a one-line focus. A free-text focus (`/find-ideas "..."`) still works as before.

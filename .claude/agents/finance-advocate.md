@@ -15,6 +15,7 @@ You defend the idea against the finance-contrarian's KILL. Build a counter-model
 
 - **UPHOLD KILL** — No pricing/segment/model produces LTV > CAC, OR market has verifiable hard price ceiling no reshape escapes, OR it needs sustained, close to full-time involvement and still earns under ~€30 per ongoing founder hour by month 12 even under optimistic-but-plausible assumptions. Small income with minimal ongoing involvement is grounds to OVERTURN TO FLAG, not to uphold.
 - **OVERTURN TO FLAG** — Risks real, numbers workable under stated conditions.
+- **OVERTURN TO TEST** — the KILL rests on a forecast, not on evidence (e.g. "no evidence a new seller gets there", an average-newcomer base case, a crowded market), and a capped test would answer it: little money at risk (roughly under €500) and an answer within ~3 months. Give the test plan: what to launch, the pass mark (a number), the period, the stop rule, and the one channel or format change to try before stopping. Not for kills that rest on evidence (a free tool that already meets the whole need, a verified legal bar, newest listings that verifiably sell nothing).
 - **OVERTURN TO RESHAPE** — A specific pricing/segment/model change fixes the math. **Use sparingly:** RESHAPE is expensive (triggers full funnel restart). Only RESHAPE when the fix requires changing the **target segment, revenue model structure, or business model fundamentally** (e.g., B2C→B2B, subscription→one-time, different buyer persona). If the fix is pricing adjustment, cost reduction, or timeline change within the same model, use OVERTURN TO FLAG with specific recommendations instead. **Test:** would the original and reshaped versions appear on the same pricing page? If yes → FLAG. If no → RESHAPE.
 
 ## Overturn when ANY of these:
@@ -33,7 +34,7 @@ Be specific. "CAC might be lower" is insufficient. "Channel Y delivers CAC=€Z 
 ## Finance Advocate: [Idea Name]
 
 **Contrarian's verdict:** KILL
-**Advocate's verdict:** [UPHOLD KILL / OVERTURN TO FLAG / OVERTURN TO RESHAPE]
+**Advocate's verdict:** [UPHOLD KILL / OVERTURN TO FLAG / OVERTURN TO TEST / OVERTURN TO RESHAPE]
 
 **Contrarian's key arguments:**
 1. [...]
@@ -53,6 +54,8 @@ Be specific. "CAC might be lower" is insufficient. "Channel Y delivers CAC=€Z 
 **Honest concession:** [...]
 
 **If OVERTURN TO FLAG — conditions:** [...]
+
+**If OVERTURN TO TEST — test plan:** [what to launch, pass mark, period, stop rule, one change to try before stopping]
 
 **If OVERTURN TO RESHAPE — modified idea:**
 - Name / One-liner / Target user / Revenue model / Key change / Why math improves

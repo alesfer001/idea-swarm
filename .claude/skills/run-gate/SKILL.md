@@ -107,6 +107,7 @@ Read `pipeline.md` to confirm gate order and get the gate numbering.
 **Handle the advocate verdict:**
 - **UPHOLD KILL:** Update state.md: `status: killed`, `killed_at: [gate]`. Go to Step 5 (killed).
 - **OVERTURN TO FLAG:** Log the debate in state.md `## Debates` section. Mark gate as FLAG. Advance to next gate.
+- **OVERTURN TO TEST:** Log the debate and the test plan in state.md `## Debates`. Mark the gate as TEST (advance like FLAG). The final report's label becomes TEST FIRST unless a later gate kills on evidence.
 - **OVERTURN TO RESHAPE:**
   - If `reshape_depth < reshape_budget`: go to Step 3d (reshape).
   - If `reshape_depth >= reshape_budget`: convert to FLAG. Log "Reshape budget exhausted — advocate's reshape recorded as FLAG." Advance to next gate.
@@ -199,6 +200,10 @@ The gate agents run on a smaller model; you are the check on them. After each an
 - **Facts:** dates, deadlines, thresholds, prices, fees, laws and regulators. Flag anything that looks wrong or that a later agent contradicts.
 - **Internal consistency:** numbers that don't add up (e.g. a sales projection that contradicts the market gate's size, a table whose rows don't match its own inputs), and conclusions that don't follow from the evidence.
 - **Founder context:** assumptions that contradict the idea, `learnings.md` or the Founder economics in `pipeline.md` (e.g. inflated manual build estimates when the founder builds with Claude Code, pricing the founder's time at freelance day rates for a side project, assuming no budget when none was stated, recommending a ruled-out channel).
+- **Sums (every finance number, checked twice):** per-hour = monthly net income ÷ monthly founder hours (never monthly income ÷ weekly hours); VAT taken out before fees; per-order fees charged per order, not per month; upkeep hours are hours, not a cost in €. Redo any sum the verdict rests on and write the corrected figure. (Backtest 2026-12: wrong per-hour sums in 6 of 16 cases.)
+- **Dates:** when the idea says "as if today were <date>", drop every source dated after it and say which were dropped.
+- **Legal claims:** a KILL or a "no" that rests on a legal point must cite the text (article or case, and date) or the administration's page. Mark an uncited legal claim "unverified": on its own it can't carry a KILL. (Backtest case 13: an uncited "the cashback is illegal" would have killed a service grossing ~€28k a month.)
+- **Forecast kills:** if a KILL rests on a forecast rather than evidence and a capped test would answer it cheaply, say so in your note, so the advocate can weigh OVERTURN TO TEST. (Backtest: 5 of 16 winners were talked down on average-newcomer forecasts.)
 - **Honesty:** suggested marketing copy that makes untrue claims (invented testimonials, "customers said" before there are customers, implied official endorsement).
 
 Record what you find as **"Orchestrator note:"** bullets in the gate file's `## Summary`. Never edit `## Full Output`. Pass the notes to the next agent: the contrarian gets them as "Verify specifically", and later gates see them through the summaries. Your notes don't change a verdict on their own; the contrarian or advocate decides.
@@ -227,7 +232,7 @@ Every gate result file in `.eval/gates/` MUST use this format:
 ```markdown
 ---
 gate: [domain]-[analyst|contrarian|advocate]
-verdict: [PASS|FLAG|KILL|RESHAPE|UPHOLD KILL|OVERTURN TO FLAG|OVERTURN TO RESHAPE]
+verdict: [PASS|FLAG|KILL|RESHAPE|UPHOLD KILL|OVERTURN TO FLAG|OVERTURN TO TEST|OVERTURN TO RESHAPE]
 score: [X/10 or n/a]
 pass_number: [N]
 ---

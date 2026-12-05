@@ -41,6 +41,9 @@ Based on state.md and gate results:
 - **KILLED** — killed at a gate (contrarian KILL + advocate UPHOLD KILL)
 
 Combine as needed (e.g., reshaped AND survived after debate AND with flags).
+- **TEST FIRST** — any gate ended in OVERTURN TO TEST, or the plain answer is "only as a capped test". Give the test plan (pass mark, period, stop rule, one change to try before stopping) right under the verdict.
+
+**The label must match the plain answer.** Write the plain answer to "would you back this?" first, then pick the label that agrees with it: "no" → KILLED (name the gate whose finding decides it, even if every gate returned FLAG); "only as a capped test" → TEST FIRST; "yes" → a SURVIVED variant. Never "SURVIVED" over a "don't back it" answer. (Backtest 2026-12: label and answer disagreed in 6 of 16 cases.)
 
 ### Step 3: Write the final report
 
