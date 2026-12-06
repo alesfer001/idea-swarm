@@ -41,7 +41,7 @@ Based on state.md and gate results:
 - **KILLED** — killed at a gate (contrarian KILL + advocate UPHOLD KILL)
 
 Combine as needed (e.g., reshaped AND survived after debate AND with flags).
-- **TEST FIRST** — any gate ended in OVERTURN TO TEST, or the plain answer is "only as a capped test". Give the test plan (money pass mark, period, stop rule, one change to try before stopping, cash at risk) right under the verdict, with the odds it passes (likely / unsure / unlikely) and the reason.
+- **TEST FIRST** — any gate ended in OVERTURN TO TEST, or the plain answer is "only as a capped test". Give the test plan (money pass mark, period, stop rule, one change to try before stopping, cash at risk) right under the verdict, with the odds the business works if the test is run well (likely / unsure / unlikely) and the reason. Show that the test budget can reach its pass mark.
 
 **The label must match the plain answer.** Write the plain answer to "would you back this?" first, then pick the label that agrees with it: "no" → KILLED (name the gate whose finding decides it, even if every gate returned FLAG); "only as a capped test" → TEST FIRST; "yes" → a SURVIVED variant. Never "SURVIVED" over a "don't back it" answer. With TEST FIRST and odds "unlikely", write the plain answer as "no, unless this test surprises us", so a reader sees a probable loser. (Backtest 2026-12: label and answer disagreed in 6 of 16 cases.)
 
