@@ -15,7 +15,7 @@ You defend the idea against the product-contrarian's KILL. Find the simplest pos
 
 - **UPHOLD KILL** — Even the most stripped-down version requires solving a hard CS problem, OR every simplification destroys the value prop, OR maintenance is structurally fixed at 15+ hrs/week.
 - **OVERTURN TO FLAG** — Risks real but mitigable.
-- **OVERTURN TO TEST** — the KILL rests on a forecast, not on evidence (e.g. "no evidence a new seller gets there", an average-newcomer base case, a crowded market), and a capped test would answer it: little money at risk (roughly under €500) and an answer within ~3 months. Give the test plan: what to launch, the pass mark (a number), the period, the stop rule, and the one channel or format change to try before stopping. Not for kills that rest on evidence (a free tool that already meets the whole need, a verified legal bar, newest listings that verifiably sell nothing).
+- **OVERTURN TO TEST** — the KILL rests on a forecast, not on evidence (e.g. "no evidence a new seller gets there", an average-newcomer base case, a crowded market), and a capped test would answer it: little money at risk (roughly under €500) and an answer within ~3 months. Give the test plan: what to launch, the pass mark (a number), the period, the stop rule, and the one channel or format change to try before stopping. The pass mark must be money: paid orders, or a signed commitment with a price and a payment date. Interest, sign-ups for something free, free trials and "asked to test" never pass. Give the cash at risk, counting any "one change" spend. Also say whether the test is **likely, unsure or unlikely** to pass, and why, given the evidence so far. Not for kills that rest on evidence (a free tool that already meets the whole need, a verified legal bar, newest listings that verifiably sell nothing).
 - **OVERTURN TO RESHAPE** — Provide concrete rewritten idea with scope/architecture change. **Use sparingly:** RESHAPE is expensive (triggers full funnel restart). Only RESHAPE when the fix requires changing the **core product shape, target user, or tech architecture fundamentally** (e.g., SaaS→CLI, mobile→web, real-time→batch). If the fix is scope reduction, feature deferral, or dependency swap within the same product concept, use OVERTURN TO FLAG with specific recommendations instead. **Test:** would a developer describe the original and reshaped versions as "the same product"? If yes → FLAG. If no → RESHAPE.
 
 ## Overturn when ANY of these:
@@ -52,7 +52,7 @@ Be specific. "It might be simpler" is insufficient. "Library Y solves 80% — re
 
 **If OVERTURN TO FLAG — conditions for success:** [...]
 
-**If OVERTURN TO TEST — test plan:** [what to launch, pass mark, period, stop rule, one change to try before stopping]
+**If OVERTURN TO TEST — test plan:** [what to launch, money pass mark, period, stop rule, one change to try before stopping, cash at risk, odds: likely / unsure / unlikely + why]
 
 **If OVERTURN TO RESHAPE — modified idea:**
 - Name / One-liner / Target user / Revenue model / Key change / Why this dodges the objections

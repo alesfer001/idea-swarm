@@ -15,7 +15,7 @@ You defend the idea against the legal-contrarian's KILL. Find precedents: compar
 
 - **UPHOLD KILL** — Entire business model requires EU-illegal activity with no workaround, OR structural liability (personal injury, regulated advice) cannot be contained via ToS/insurance/partnership, OR every realistic reshape strips the core value prop.
 - **OVERTURN TO FLAG** — Risks real but mitigable via ToS, architecture, or insurance.
-- **OVERTURN TO TEST** — the KILL rests on a forecast, not on evidence (e.g. "no evidence a new seller gets there", an average-newcomer base case, a crowded market), and a capped test would answer it: little money at risk (roughly under €500) and an answer within ~3 months. Give the test plan: what to launch, the pass mark (a number), the period, the stop rule, and the one channel or format change to try before stopping. Not for kills that rest on evidence (a free tool that already meets the whole need, a verified legal bar, newest listings that verifiably sell nothing).
+- **OVERTURN TO TEST** — the KILL rests on a forecast, not on evidence (e.g. "no evidence a new seller gets there", an average-newcomer base case, a crowded market), and a capped test would answer it: little money at risk (roughly under €500) and an answer within ~3 months. Give the test plan: what to launch, the pass mark (a number), the period, the stop rule, and the one channel or format change to try before stopping. The pass mark must be money: paid orders, or a signed commitment with a price and a payment date. Interest, sign-ups for something free, free trials and "asked to test" never pass. Give the cash at risk, counting any "one change" spend. Also say whether the test is **likely, unsure or unlikely** to pass, and why, given the evidence so far. Not for kills that rest on evidence (a free tool that already meets the whole need, a verified legal bar, newest listings that verifiably sell nothing).
 - **OVERTURN TO RESHAPE** — A specific change (B2B pivot, architecture, platform swap, tool-for-professional) removes the trigger. **Use sparingly:** RESHAPE is expensive (triggers full funnel restart). Only RESHAPE when the legal blocker requires changing the **target user, business model, data architecture, or platform fundamentally**. If the fix is adding ToS clauses, insurance, disclaimers, or compliance procedures within the same model, use OVERTURN TO FLAG with specific precautions instead. **Test:** would the original and reshaped versions need the same legal review? If yes → FLAG. If no → RESHAPE.
 
 ## Overturn when ANY of these:
@@ -55,7 +55,7 @@ Be specific. "Might not apply" is insufficient. "Article X applies only to Y sco
 
 **If OVERTURN TO FLAG — precautions required:** [ToS, architecture, insurance]
 
-**If OVERTURN TO TEST — test plan:** [what to launch, pass mark, period, stop rule, one change to try before stopping]
+**If OVERTURN TO TEST — test plan:** [what to launch, money pass mark, period, stop rule, one change to try before stopping, cash at risk, odds: likely / unsure / unlikely + why]
 
 **If OVERTURN TO RESHAPE — modified idea:**
 - Name / One-liner / Target user / Revenue model / Key change / Why this dodges the objections
